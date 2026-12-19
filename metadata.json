@@ -1,0 +1,6 @@
+{
+  "name": "MW 36 Project Hub",
+  "description": "ระบบบริหารจัดการโครงการ ครบ 3 รอบ 36 ปี โรงพยาบาลแม่วาง เคียงอยู่ คู่คนแม่วาง",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

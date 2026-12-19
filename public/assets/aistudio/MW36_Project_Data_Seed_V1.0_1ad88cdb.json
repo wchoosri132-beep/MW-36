@@ -1,0 +1,1810 @@
+{
+  "schemaVersion": "1.0",
+  "seedKind": "project_knowledge_and_review_backlog",
+  "asOf": "2026-12-19",
+  "timezone": "Asia/Bangkok",
+  "locale": "th-TH",
+  "currency": "THB",
+  "importPolicy": {
+    "mode": "review_before_commit",
+    "upsertKey": "id",
+    "allowDestructiveOverwrite": false,
+    "createCalendarEvents": false,
+    "createExternalMessages": false,
+    "unknownProgress": null,
+    "description": "งานเสนอให้ตรวจยืนยันก่อนนำเข้า; ไม่มีการยืนยันสถานะเสร็จงานหรือยอดจริง"
+  },
+  "project": {
+    "id": "MW36",
+    "title": "ครบ 3 รอบ 36 ปี โรงพยาบาลแม่วาง",
+    "tagline": "เคียงอยู่ คู่คนแม่วาง",
+    "organization": "โรงพยาบาลแม่วาง",
+    "mainEventDate": "2027-03-07",
+    "mainEventEvidenceStatus": "scheduled",
+    "objective": "สมทบทุนเสริมความมั่นคงแข็งแรงโครงสร้างอาคารพระครูบาบุญหลวงเพื่อรองรับบริการประชาชน",
+    "draftStartDate": "2026-12-01",
+    "draftEndDate": "2027-04-30",
+    "approvedStartDate": null,
+    "approvedEndDate": null,
+    "approvalStatus": "unverified",
+    "actualProgress": null,
+    "actualFundraisingTHB": null,
+    "approvedFundraisingTargetTHB": null,
+    "actualExpensesTHB": null,
+    "approvedBudgetTHB": null,
+    "publicFundraisingTargetTHB": null,
+    "sourceIds": [
+      "S01",
+      "S12",
+      "S13",
+      "S14"
+    ]
+  },
+  "facts": [
+    {
+      "id": "F01",
+      "label": "โรงพยาบาลชุมชน F2 ขนาด 30 เตียง เปิด 30 พ.ค. 2534",
+      "sourceIds": [
+        "S01"
+      ],
+      "evidenceStatus": "documented"
+    },
+    {
+      "id": "F02",
+      "label": "ประชากร 31,998 คน / ผู้รับบริการ 300–400 ครั้งต่อวัน ตามร่าง ต้องยืนยันช่วงข้อมูล",
+      "sourceIds": [
+        "S01"
+      ],
+      "evidenceStatus": "unverified"
+    },
+    {
+      "id": "F03",
+      "label": "อาคารมีรายงานตรวจสอบและข้อเสนอเสริมโครงสร้าง ไม่ใช่ใบรับรองปลอดภัย",
+      "sourceIds": [
+        "S04",
+        "S09",
+        "S10"
+      ],
+      "evidenceStatus": "documented",
+      "visibility": "internal"
+    },
+    {
+      "id": "F04",
+      "label": "แผนบริการเสนอชั้น 1 ER/คลอด ชั้น 2 กายภาพฟื้นฟู/แพทย์แผนไทย ชั้น 3 คลินิกทุกช่วงวัย ชั้น 4 ประชุม/บุคลากร (ข้อเสนอ)",
+      "sourceIds": [
+        "S02",
+        "S12"
+      ],
+      "evidenceStatus": "proposed"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "title": "ร่างโครงการทอดผ้าป่ามหากุศลสมทบทุนเสริมความมั่นคงแข็งแรงโครงสร้างอาคาร พระครูบาบุญหลวง.docx",
+      "kind": "folder",
+      "sourcePointer": "libfile_98753832ce848191b90bb1708d0fa1b6",
+      "documentDate": "2026-12-08",
+      "evidenceStatus": "draft"
+    },
+    {
+      "id": "S02",
+      "title": "สรุปผลการประชุมเสริมโครงสร้างอาคาร_27ตค2569.pdf",
+      "kind": "folder",
+      "sourcePointer": "libfile_e70fd212b72c81919cd54214f94ad684",
+      "documentDate": "2026-10-27",
+      "evidenceStatus": "documented"
+    },
+    {
+      "id": "S03",
+      "title": "670917 แบบเสริมเหล็กโรงพยาบาลแม่วาง.pdf",
+      "kind": "project_source",
+      "sourcePointer": "file_000000008a04821181b0ead65e6484c6",
+      "documentDate": null,
+      "evidenceStatus": "documented"
+    },
+    {
+      "id": "S04",
+      "title": "1_FINAL REPORT_รพ แม่วาง_Executive summary.pdf",
+      "kind": "project_source",
+      "sourcePointer": "file_000000005a088211bba3bb6d97170737",
+      "documentDate": null,
+      "evidenceStatus": "documented"
+    },
+    {
+      "id": "S05",
+      "title": "หนังสือ ถึง รมช.กท.สาธารณสุข ขอพิจารณาจัดสรรงบประมาณ โรงพยาบาลแม่วาง.docx",
+      "kind": "project_source",
+      "sourcePointer": "file_00000000e13c8207a59dc4a830a33fd4",
+      "documentDate": "2025-11-10",
+      "evidenceStatus": "documented"
+    },
+    {
+      "id": "S06",
+      "title": "หนังสือ ถึง รมช.กท.สาธารณสุข ขอพิจารณาจัดสรรงบประมาณ โรงพยาบาลแม่วาง.pdf",
+      "kind": "project_source",
+      "sourcePointer": "file_00000000ccd8821191e46dab6bf44d83",
+      "documentDate": null,
+      "evidenceStatus": "documented"
+    },
+    {
+      "id": "S07",
+      "title": "Timeline อาคารครูบาบุญหลวง รพ.แม่วาง.docx",
+      "kind": "project_source",
+      "sourcePointer": "file_000000008dec82118383b92206dd2f48",
+      "documentDate": null,
+      "evidenceStatus": "documented"
+    },
+    {
+      "id": "S08",
+      "title": "Timeline อาคารครูบาบุญหลวง รพ.แม่วาง.pdf",
+      "kind": "project_source",
+      "sourcePointer": "file_000000001e9c821184186d3d62dad488",
+      "documentDate": null,
+      "evidenceStatus": "documented"
+    },
+    {
+      "id": "S09",
+      "title": "อว.302 รายงานผลการตรวจสอบ-รพ.แม่วาง.pdf",
+      "kind": "project_source",
+      "sourcePointer": "file_00000000040882079257da044a5e9445",
+      "documentDate": "2025-08-08",
+      "evidenceStatus": "documented"
+    },
+    {
+      "id": "S10",
+      "title": "25681126.Presentation.PBD.meawang.pdf",
+      "kind": "project_source",
+      "sourcePointer": "file_00000000d6d4821192465c1f75ef41eb",
+      "documentDate": null,
+      "evidenceStatus": "documented"
+    },
+    {
+      "id": "S11",
+      "title": "ปร_4 - BOQ - งานวิศวกรรมโครงสร้าง_เสริม_รพ_แม่วาง.xlsx",
+      "kind": "project_source",
+      "sourcePointer": "file_000000003c608211bac749c8ee4351aa",
+      "documentDate": null,
+      "evidenceStatus": "unverified"
+    },
+    {
+      "id": "S12",
+      "title": "บันทึกบริบทการสนทนาผู้บริหาร",
+      "kind": "conversation",
+      "sourcePointer": null,
+      "documentDate": null,
+      "evidenceStatus": "proposed"
+    },
+    {
+      "id": "S13",
+      "title": "MW36_Calendar_Seed.json",
+      "kind": "companion",
+      "sourcePointer": "libfile_2da586a9a73481919bcf605d3af5005d",
+      "documentDate": "2026-12-19",
+      "evidenceStatus": "scheduled"
+    },
+    {
+      "id": "S14",
+      "title": "ร่างโครงการฉบับก่อนหน้าและหนังสือขออนุมัติ (ดูดัชนีไฟล์)",
+      "kind": "folder_index",
+      "sourcePointer": null,
+      "documentDate": null,
+      "evidenceStatus": "draft"
+    },
+    {
+      "id": "S15",
+      "title": "MW36_Folder_Document_Index.csv",
+      "kind": "companion",
+      "sourcePointer": null,
+      "documentDate": "2026-12-19",
+      "evidenceStatus": "documented"
+    }
+  ],
+  "workstreams": [
+    {
+      "id": "WS01",
+      "name": "บริหารโครงการ",
+      "order": 1,
+      "editable": true,
+      "actualProgress": null
+    },
+    {
+      "id": "WS02",
+      "name": "วิศวกรรมและอาคาร",
+      "order": 2,
+      "editable": true,
+      "actualProgress": null
+    },
+    {
+      "id": "WS03",
+      "name": "ระดมทุนและผ้าป่า",
+      "order": 3,
+      "editable": true,
+      "actualProgress": null
+    },
+    {
+      "id": "WS04",
+      "name": "ภาคีเครือข่าย",
+      "order": 4,
+      "editable": true,
+      "actualProgress": null
+    },
+    {
+      "id": "WS05",
+      "name": "ประชาสัมพันธ์",
+      "order": 5,
+      "editable": true,
+      "actualProgress": null
+    },
+    {
+      "id": "WS06",
+      "name": "การเงินและธรรมาภิบาล",
+      "order": 6,
+      "editable": true,
+      "actualProgress": null
+    },
+    {
+      "id": "WS07",
+      "name": "การจัดงาน 7 มี.ค. 2570",
+      "order": 7,
+      "editable": true,
+      "actualProgress": null
+    },
+    {
+      "id": "WS08",
+      "name": "ติดตามผลหลังจัดงาน",
+      "order": 8,
+      "editable": true,
+      "actualProgress": null
+    }
+  ],
+  "tasks": [
+    {
+      "id": "MW36-WS01-T01",
+      "workstreamId": "WS01",
+      "title": "ยืนยันโครงการฉบับลงนามและวันสิ้นสุด",
+      "sourceIds": [
+        "S01",
+        "S14"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ผู้บริหาร/เลขานุการ",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS01-T02",
+      "workstreamId": "WS01",
+      "title": "ตรวจคำสั่งแต่งตั้งคณะทำงานและกำหนดเจ้าของงาน",
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "เลขานุการ",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS01-T03",
+      "workstreamId": "WS01",
+      "title": "จัดทำแผนงานรวมและ Milestones",
+      "sourceIds": [
+        "S01",
+        "S12",
+        "S13"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "เลขานุการ",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS01-T04",
+      "workstreamId": "WS01",
+      "title": "รวบรวมมติประชุมและติดตาม Action Items",
+      "sourceIds": [
+        "S02",
+        "S13"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "เลขานุการ",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS01-T05",
+      "workstreamId": "WS01",
+      "title": "ตั้งรอบทบทวนงานและรายงาน Progress",
+      "sourceIds": [
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ผู้บริหาร",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS02-T01",
+      "workstreamId": "WS02",
+      "title": "ยืนยันประวัติอาคารและวันส่งมอบจากต้นฉบับ",
+      "sourceIds": [
+        "S05",
+        "S07",
+        "S08"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมอาคาร",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS02-T02",
+      "workstreamId": "WS02",
+      "title": "ติดตามการจัดทำแบบเสริมโครงสร้างและลายเซ็นวิศวกรตามมติ 27 ต.ค.",
+      "sourceIds": [
+        "S02",
+        "S03"
+      ],
+      "recordType": "meeting_action",
+      "evidenceStatus": "documented",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมวิศวกรรม",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal",
+      "assignedOrganizationAsRecorded": "บริษัทลำปางซอยด์เทส",
+      "targetWindowAsRecorded": "2–3 สัปดาห์จากวันที่ประชุม 27 ต.ค. 2569",
+      "calculatedReviewWindow": [
+        "2026-11-10",
+        "2026-11-17"
+      ]
+    },
+    {
+      "id": "MW36-WS02-T03",
+      "workstreamId": "WS02",
+      "title": "ติดตามผลตรวจแบบตามมติ 27 ต.ค.",
+      "sourceIds": [
+        "S02"
+      ],
+      "recordType": "meeting_action",
+      "evidenceStatus": "documented",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมวิศวกรรม",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [
+        "MW36-WS02-T02"
+      ],
+      "visibility": "internal",
+      "reviewersAsRecorded": [
+        "ดร.กรพล สายเชื้อ",
+        "นายวิกร โตวราพงศ์"
+      ]
+    },
+    {
+      "id": "MW36-WS02-T04",
+      "workstreamId": "WS02",
+      "title": "ยืนยัน BOQ ฉบับล่าสุดและความถูกต้องของหัวเอกสาร",
+      "sourceIds": [
+        "S10",
+        "S11"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมวิศวกรรม/พัสดุ",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS02-T05",
+      "workstreamId": "WS02",
+      "title": "ยืนยันผังการใช้ประโยชน์และแผนบริการ",
+      "sourceIds": [
+        "S02",
+        "S05",
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมบริการและวิศวกรรม",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS02-T06",
+      "workstreamId": "WS02",
+      "title": "ยืนยันอนุมัติแบบและวงเงินก่อนจัดหา",
+      "sourceIds": [
+        "S01",
+        "S02",
+        "S05"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ผู้บริหาร/พัสดุ",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [
+        "MW36-WS02-T03",
+        "MW36-WS02-T04",
+        "MW36-WS02-T05"
+      ],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS02-T07",
+      "workstreamId": "WS02",
+      "title": "จัดทำแผนจัดหาและก่อสร้างเสริมโครงสร้าง",
+      "sourceIds": [
+        "S02",
+        "S10"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมอาคาร/พัสดุ",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [
+        "MW36-WS02-T06"
+      ],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS02-T08",
+      "workstreamId": "WS02",
+      "title": "ติดตามก่อสร้างและตรวจรับตามแบบ",
+      "sourceIds": [
+        "S02",
+        "S10"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมอาคาร",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [
+        "MW36-WS02-T07"
+      ],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS02-T09",
+      "workstreamId": "WS02",
+      "title": "ตรวจสอบความปลอดภัยและความพร้อมบริการก่อนเปิดใช้",
+      "sourceIds": [
+        "S04",
+        "S10",
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "วิศวกร/ผู้มีอำนาจ/ทีมบริการ",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [
+        "MW36-WS02-T08"
+      ],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS03-T01",
+      "workstreamId": "WS03",
+      "title": "จัดทำแผนรณรงค์และช่องทางระดมทุน",
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมระดมทุน",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [
+        "MW36-WS06-T01"
+      ],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS03-T02",
+      "workstreamId": "WS03",
+      "title": "กำหนดรูปแบบและจุดต้นผ้าป่าตามร้านค้า/ชุมชน",
+      "sourceIds": [
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมระดมทุน",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS03-T03",
+      "workstreamId": "WS03",
+      "title": "จัดแผนกระจายซองและติดตามจุดรับเงิน",
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมระดมทุน",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS03-T04",
+      "workstreamId": "WS03",
+      "title": "ยืนยันรายละเอียดฟุตบอลการกุศล 15 ม.ค. 2570",
+      "sourceIds": [
+        "S13"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมกิจกรรม",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS03-T05",
+      "workstreamId": "WS03",
+      "title": "ติดตามยอดแสดงเจตนาสมทบและส่งหลักฐานยอดรับให้ฝ่ายการเงิน",
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมระดมทุน",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS03-T06",
+      "workstreamId": "WS03",
+      "title": "ประสานขบวนและกิจกรรมผ้าป่า 6–7 มี.ค.",
+      "sourceIds": [
+        "S01",
+        "S13"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมระดมทุน",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS04-T01",
+      "workstreamId": "WS04",
+      "title": "จัดทะเบียนภาคีสงฆ์และวัดเครือข่าย",
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมภาคี",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS04-T02",
+      "workstreamId": "WS04",
+      "title": "ประสานนายอำเภอ อปท. และชุมชน",
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมภาคี",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS04-T03",
+      "workstreamId": "WS04",
+      "title": "ประสานภาคเอกชนและผู้สนับสนุน",
+      "sourceIds": [
+        "S01",
+        "S02",
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมภาคี",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS04-T04",
+      "workstreamId": "WS04",
+      "title": "บันทึกผู้ประสาน สถานะตอบรับ และนัดหมาย",
+      "sourceIds": [
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมภาคี",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS05-T01",
+      "workstreamId": "WS05",
+      "title": "เลือก master logo และแนวทางสื่อสารที่อนุมัติ",
+      "sourceIds": [
+        "S12",
+        "S15"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมสื่อสาร",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS05-T02",
+      "workstreamId": "WS05",
+      "title": "ยืนยัน Poster และ Onepage ฉบับเผยแพร่",
+      "sourceIds": [
+        "S12",
+        "S15"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมสื่อสาร",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS05-T03",
+      "workstreamId": "WS05",
+      "title": "จัดทำรายการสื่อหน้างาน/เสื้อ/ถุง/ป้าย/กล่องบริจาค",
+      "sourceIds": [
+        "S12",
+        "S15"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมสื่อสาร",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS05-T04",
+      "workstreamId": "WS05",
+      "title": "กำหนดตารางเผยแพร่สื่อออนไลน์และ LINE OA",
+      "sourceIds": [
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมสื่อสาร",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS05-T05",
+      "workstreamId": "WS05",
+      "title": "ยืนยันข้อความและ QR ก่อนเผยแพร่หรือผลิตสื่อ",
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมสื่อสาร/การเงิน",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [
+        "MW36-WS06-T02"
+      ],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS05-T06",
+      "workstreamId": "WS05",
+      "title": "จัดทะเบียนเวอร์ชันสื่อและหลักฐานอนุมัติ",
+      "sourceIds": [
+        "S12",
+        "S15"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมสื่อสาร",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS06-T01",
+      "workstreamId": "WS06",
+      "title": "ตรวจหลักฐานอนุมัติเรี่ยไรและคณะกรรมการกำกับเงิน",
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมการเงิน/ผู้บริหาร",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS06-T02",
+      "workstreamId": "WS06",
+      "title": "ยืนยันบัญชี ช่องทางรับบริจาคและ QR",
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมการเงิน",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS06-T03",
+      "workstreamId": "WS06",
+      "title": "ทบทวนร่างตัวเลขงบประมาณและแหล่งค่าใช้จ่าย",
+      "sourceIds": [
+        "S01",
+        "S14"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมการเงิน",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS06-T04",
+      "workstreamId": "WS06",
+      "title": "กำหนดกระบวนการรับมอบ ใบเสร็จ และ e-donation ตามอนุมัติ",
+      "sourceIds": [
+        "S01"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมการเงิน",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS06-T05",
+      "workstreamId": "WS06",
+      "title": "ติดตามรายรับ รายจ่าย และกระทบยอด",
+      "sourceIds": [
+        "S01"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมการเงิน",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS06-T06",
+      "workstreamId": "WS06",
+      "title": "กำหนดแบบรายงานกำกับเงินและสิทธิการเข้าถึง",
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมการเงิน",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS07-T01",
+      "workstreamId": "WS07",
+      "title": "ยืนยันสถานที่และกำหนดการพิธี 7 มี.ค. 2570",
+      "sourceIds": [
+        "S01",
+        "S13"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมจัดงาน",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS07-T02",
+      "workstreamId": "WS07",
+      "title": "ประสานพิธีสงฆ์และแขก",
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมพิธีการ",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS07-T03",
+      "workstreamId": "WS07",
+      "title": "จัดทำผังพื้นที่และแผนรับรอง/ความปลอดภัย",
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมสถานที่",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS07-T04",
+      "workstreamId": "WS07",
+      "title": "เตรียมวัสดุ อาหาร ป้าย และทีมปฏิบัติงาน",
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมจัดงาน",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS07-T05",
+      "workstreamId": "WS07",
+      "title": "จัดแผนรับบริจาคและรับมอบ ณ จุดจัดงาน",
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมจัดงาน/การเงิน",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS07-T06",
+      "workstreamId": "WS07",
+      "title": "จัดแผนสำรองและซักซ้อมก่อนวันจริง",
+      "sourceIds": [
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมจัดงาน",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS08-T01",
+      "workstreamId": "WS08",
+      "title": "จัดทำรายงานรายรับรายจ่ายและยอดคงเหลือที่ตรวจสอบแล้ว",
+      "sourceIds": [
+        "S01"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมการเงิน",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [
+        "MW36-WS06-T05"
+      ],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS08-T02",
+      "workstreamId": "WS08",
+      "title": "รายงานผลต่อผู้มีอำนาจและสื่อสารชุมชนตามที่อนุมัติ",
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "เลขานุการ/สื่อสาร",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS08-T03",
+      "workstreamId": "WS08",
+      "title": "ขอบคุณภาคีและผู้มีจิตศรัทธา",
+      "sourceIds": [
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมภาคี/สื่อสาร",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    },
+    {
+      "id": "MW36-WS08-T04",
+      "workstreamId": "WS08",
+      "title": "จัดทำแผนติดตามและสื่อสารความก้าวหน้าการเสริมอาคาร",
+      "sourceIds": [
+        "S01",
+        "S02",
+        "S12"
+      ],
+      "recordType": "backlog_candidate",
+      "evidenceStatus": "proposed",
+      "status": "unverified",
+      "progress": null,
+      "ownerIds": [],
+      "suggestedRole": "ทีมอาคาร/ผู้บริหาร",
+      "startDate": null,
+      "dueDate": null,
+      "completedAt": null,
+      "dependencyIds": [],
+      "visibility": "internal"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "M01",
+      "title": "วางศิลาฤกษ์อาคาร",
+      "date": "2013-07-15",
+      "evidenceStatus": "documented",
+      "sourceIds": [
+        "S07",
+        "S08"
+      ],
+      "workstreamId": "WS02",
+      "status": "unverified",
+      "progress": null,
+      "calendarImport": false
+    },
+    {
+      "id": "M02",
+      "title": "ส่งมอบอาคาร",
+      "date": null,
+      "evidenceStatus": "conflicting",
+      "sourceIds": [
+        "S05",
+        "S07",
+        "S08"
+      ],
+      "workstreamId": "WS02",
+      "status": "unverified",
+      "progress": null,
+      "calendarImport": false,
+      "candidateDates": [
+        "2022-12-10",
+        "2022-12-25"
+      ]
+    },
+    {
+      "id": "M03",
+      "title": "ขึ้นทะเบียนอาคาร",
+      "date": "2023-04-28",
+      "evidenceStatus": "documented",
+      "sourceIds": [
+        "S07",
+        "S08"
+      ],
+      "workstreamId": "WS02",
+      "status": "unverified",
+      "progress": null,
+      "calendarImport": false
+    },
+    {
+      "id": "M04",
+      "title": "หนังสือรายงานผลการตรวจสอบ",
+      "date": "2025-08-08",
+      "evidenceStatus": "documented",
+      "sourceIds": [
+        "S09"
+      ],
+      "workstreamId": "WS02",
+      "status": "unverified",
+      "progress": null,
+      "calendarImport": false
+    },
+    {
+      "id": "M05",
+      "title": "หนังสือขอพิจารณาจัดสรรงบประมาณ",
+      "date": "2025-11-10",
+      "evidenceStatus": "documented",
+      "sourceIds": [
+        "S05"
+      ],
+      "workstreamId": "WS02",
+      "status": "unverified",
+      "progress": null,
+      "calendarImport": false
+    },
+    {
+      "id": "M06",
+      "title": "ประชุมเสริมโครงสร้าง",
+      "date": "2026-10-27",
+      "evidenceStatus": "documented",
+      "sourceIds": [
+        "S02"
+      ],
+      "workstreamId": "WS02",
+      "status": "unverified",
+      "progress": null,
+      "calendarImport": false
+    },
+    {
+      "id": "M07",
+      "title": "เริ่มกรอบโครงการตามร่าง",
+      "date": "2026-12-01",
+      "evidenceStatus": "draft",
+      "sourceIds": [
+        "S01"
+      ],
+      "workstreamId": "WS01",
+      "status": "unverified",
+      "progress": null,
+      "calendarImport": false,
+      "condition": "หรือหลังได้รับอนุมัติ"
+    },
+    {
+      "id": "M08",
+      "title": "วันงานหลัก",
+      "date": "2027-03-07",
+      "evidenceStatus": "scheduled",
+      "sourceIds": [
+        "S01",
+        "S13"
+      ],
+      "workstreamId": "WS07",
+      "status": "unverified",
+      "progress": null,
+      "calendarImport": false,
+      "note": "อ้างรายการเดิมจาก Calendar Seed; ไม่สร้าง calendar event ซ้ำ"
+    },
+    {
+      "id": "M09",
+      "title": "สิ้นสุดกรอบร่างล่าสุด",
+      "date": "2027-04-30",
+      "evidenceStatus": "draft",
+      "sourceIds": [
+        "S01",
+        "S14"
+      ],
+      "workstreamId": "WS01",
+      "status": "unverified",
+      "progress": null,
+      "calendarImport": false
+    }
+  ],
+  "meetings": [
+    {
+      "id": "MT01",
+      "title": "ประชุมเสริมโครงสร้างอาคาร",
+      "date": "2026-10-27",
+      "startTime": "10:00",
+      "endTime": "10:40",
+      "location": "ห้องประชุมวาง",
+      "evidenceStatus": "documented",
+      "sourceIds": [
+        "S02"
+      ],
+      "decisions": [
+        {
+          "id": "D01",
+          "text": "บริษัทลำปางซอยด์เทสจัดทำแบบตามแผนการใช้ประโยชน์ พร้อมลายเซ็นวิศวกร 2–3 สัปดาห์",
+          "actionTaskId": "MW36-WS02-T02"
+        },
+        {
+          "id": "D02",
+          "text": "ส่ง ดร.กรพล และนายวิกร ตรวจสอบก่อนวางแผนเสริมโครงสร้าง",
+          "actionTaskId": "MW36-WS02-T03"
+        }
+      ]
+    }
+  ],
+  "partnerCandidates": [
+    {
+      "id": "P01",
+      "name": "พระครูบาบุญหลวง",
+      "category": "สงฆ์",
+      "contactStatus": "unverified",
+      "confirmed": null,
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "visibility": "internal"
+    },
+    {
+      "id": "P02",
+      "name": "เจ้าคณะอำเภอแม่วาง",
+      "category": "สงฆ์",
+      "contactStatus": "unverified",
+      "confirmed": null,
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "visibility": "internal"
+    },
+    {
+      "id": "P03",
+      "name": "วัดเครือข่าย",
+      "category": "สงฆ์",
+      "contactStatus": "unverified",
+      "confirmed": null,
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "visibility": "internal"
+    },
+    {
+      "id": "P04",
+      "name": "นายอำเภอแม่วาง",
+      "category": "ภาครัฐ",
+      "contactStatus": "unverified",
+      "confirmed": null,
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "visibility": "internal"
+    },
+    {
+      "id": "P05",
+      "name": "อปท.และชุมชน",
+      "category": "ท้องถิ่น",
+      "contactStatus": "unverified",
+      "confirmed": null,
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "visibility": "internal"
+    },
+    {
+      "id": "P06",
+      "name": "บริษัทซันสวีท/คุณองอาจ",
+      "category": "เอกชน",
+      "contactStatus": "unverified",
+      "confirmed": null,
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "visibility": "internal"
+    },
+    {
+      "id": "P07",
+      "name": "โรงเรียน",
+      "category": "การศึกษา",
+      "contactStatus": "unverified",
+      "confirmed": null,
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "visibility": "internal"
+    },
+    {
+      "id": "P08",
+      "name": "ผู้มีจิตศรัทธา/อาสาสมัคร",
+      "category": "ชุมชน",
+      "contactStatus": "unverified",
+      "confirmed": null,
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "visibility": "internal"
+    }
+  ],
+  "financialScenarios": [
+    {
+      "id": "B01",
+      "label": "ประมาณการเสริมโครงสร้างเดิม",
+      "minTHB": 6000000,
+      "maxTHB": 8000000,
+      "type": "estimate",
+      "sourceIds": [
+        "S07"
+      ],
+      "evidenceStatus": "draft",
+      "visibility": "internal",
+      "includeInActualTotals": false,
+      "approvalStatus": "unverified"
+    },
+    {
+      "id": "B02",
+      "label": "ประมาณการที่เคยระบุเดิม",
+      "minTHB": 11000000,
+      "maxTHB": 11000000,
+      "type": "estimate",
+      "sourceIds": [
+        "S07"
+      ],
+      "evidenceStatus": "draft",
+      "visibility": "internal",
+      "includeInActualTotals": false,
+      "approvalStatus": "unverified"
+    },
+    {
+      "id": "B03",
+      "label": "ประมาณการ PBD สไลด์ 85",
+      "minTHB": 6943000,
+      "maxTHB": 6943000,
+      "type": "estimate",
+      "sourceIds": [
+        "S10"
+      ],
+      "evidenceStatus": "draft",
+      "visibility": "internal",
+      "includeInActualTotals": false,
+      "approvalStatus": "unverified"
+    },
+    {
+      "id": "B04",
+      "label": "BOQ วัสดุและแรงงานโดยตรง",
+      "minTHB": 6351472.54,
+      "maxTHB": 6351472.54,
+      "type": "direct_cost",
+      "sourceIds": [
+        "S11"
+      ],
+      "evidenceStatus": "unverified",
+      "visibility": "internal",
+      "includeInActualTotals": false,
+      "note": "หัวเอกสารระบุโครงการอื่น ต้องยืนยัน BOQ; ไม่ใช่วงเงินอนุมัติ",
+      "approvalStatus": "unverified"
+    },
+    {
+      "id": "B05",
+      "label": "ประมาณการงานเสริมในร่างล่าสุด",
+      "minTHB": 8000000,
+      "maxTHB": 10000000,
+      "type": "estimate",
+      "sourceIds": [
+        "S01"
+      ],
+      "evidenceStatus": "draft",
+      "visibility": "internal",
+      "includeInActualTotals": false,
+      "approvalStatus": "unverified"
+    },
+    {
+      "id": "B06",
+      "label": "ร่างคาดการณ์ระดมทุนล่าสุด",
+      "minTHB": 10000000,
+      "maxTHB": 10000000,
+      "type": "draft_fundraising_forecast",
+      "sourceIds": [
+        "S01"
+      ],
+      "evidenceStatus": "draft",
+      "visibility": "internal",
+      "includeInActualTotals": false,
+      "approvalStatus": "unverified"
+    },
+    {
+      "id": "B07",
+      "label": "เป้าระดมทุนร่างก่อนหน้า",
+      "minTHB": 8000000,
+      "maxTHB": 8000000,
+      "type": "draft_fundraising_forecast",
+      "sourceIds": [
+        "S14"
+      ],
+      "evidenceStatus": "draft",
+      "visibility": "internal",
+      "includeInActualTotals": false,
+      "approvalStatus": "unverified"
+    },
+    {
+      "id": "B08",
+      "label": "ร่างค่าใช้จ่ายจัดกิจกรรม",
+      "minTHB": 79100,
+      "maxTHB": 79100,
+      "type": "draft_expenses",
+      "sourceIds": [
+        "S01"
+      ],
+      "evidenceStatus": "draft",
+      "visibility": "internal",
+      "includeInActualTotals": false,
+      "approvalStatus": "unverified"
+    },
+    {
+      "id": "B09",
+      "label": "ยอดคงเหลือคาดการณ์ตามสมมติฐาน",
+      "minTHB": 9920900,
+      "maxTHB": 9920900,
+      "type": "conditional_calculation",
+      "sourceIds": [
+        "S01"
+      ],
+      "evidenceStatus": "draft",
+      "visibility": "internal",
+      "includeInActualTotals": false,
+      "note": "10,000,000 - 79,100 ภายใต้สมมติฐานได้รับครบและอนุญาตให้หักรายจ่าย ไม่ใช่ยอดจริง",
+      "approvalStatus": "unverified"
+    }
+  ],
+  "draftExpenseItems": [
+    {
+      "label": "อาหารว่าง/เครื่องดื่ม",
+      "amountTHB": 8000,
+      "evidenceStatus": "draft",
+      "sourceIds": [
+        "S01"
+      ]
+    },
+    {
+      "label": "อาหารกลางวัน",
+      "amountTHB": 16000,
+      "evidenceStatus": "draft",
+      "sourceIds": [
+        "S01"
+      ]
+    },
+    {
+      "label": "พิธีสงฆ์",
+      "amountTHB": 12600,
+      "evidenceStatus": "draft",
+      "sourceIds": [
+        "S01"
+      ]
+    },
+    {
+      "label": "ตกแต่ง",
+      "amountTHB": 10000,
+      "evidenceStatus": "draft",
+      "sourceIds": [
+        "S01"
+      ]
+    },
+    {
+      "label": "ประชาสัมพันธ์",
+      "amountTHB": 10000,
+      "evidenceStatus": "draft",
+      "sourceIds": [
+        "S01"
+      ]
+    },
+    {
+      "label": "ซอง",
+      "amountTHB": 2500,
+      "evidenceStatus": "draft",
+      "sourceIds": [
+        "S01"
+      ]
+    },
+    {
+      "label": "วัสดุ",
+      "amountTHB": 20000,
+      "evidenceStatus": "draft",
+      "sourceIds": [
+        "S01"
+      ]
+    }
+  ],
+  "reviewQueue": [
+    {
+      "id": "Q01",
+      "workstreamId": "WS01",
+      "title": "ยืนยันร่างโครงการลงนามและกรอบเริ่ม/สิ้นสุด",
+      "sourceIds": [
+        "S01",
+        "S14"
+      ],
+      "state": "needs_review",
+      "visibility": "internal"
+    },
+    {
+      "id": "Q02",
+      "workstreamId": "WS01",
+      "title": "นำเข้าคำสั่งคณะกรรมการและเจ้าของงานจริง",
+      "sourceIds": [
+        "S01"
+      ],
+      "state": "needs_review",
+      "visibility": "internal"
+    },
+    {
+      "id": "Q03",
+      "workstreamId": "WS06",
+      "title": "หลักฐานอนุมัติเรี่ยไรและบัญชีรับบริจาคที่ถูกต้อง",
+      "sourceIds": [
+        "S01",
+        "S12"
+      ],
+      "state": "needs_review",
+      "visibility": "internal"
+    },
+    {
+      "id": "Q04",
+      "workstreamId": "WS02",
+      "title": "ติดตามสถานะแบบและผลตรวจตามมติ 27 ต.ค.",
+      "sourceIds": [
+        "S02"
+      ],
+      "state": "needs_review",
+      "visibility": "internal"
+    },
+    {
+      "id": "Q05",
+      "workstreamId": "WS02",
+      "title": "วันส่งมอบ 10 หรือ 25 ธ.ค. 2565",
+      "sourceIds": [
+        "S05",
+        "S07"
+      ],
+      "state": "needs_review",
+      "visibility": "internal"
+    },
+    {
+      "id": "Q06",
+      "workstreamId": "WS02",
+      "title": "ยืนยันแผนใช้ประโยชน์อาคารและ BOQ ล่าสุด",
+      "sourceIds": [
+        "S02",
+        "S05",
+        "S11"
+      ],
+      "state": "needs_review",
+      "visibility": "internal"
+    },
+    {
+      "id": "Q07",
+      "workstreamId": "WS06",
+      "title": "อนุมัติวงเงิน แก้ข้อความจำนวนเงิน และแหล่งค่าใช้จ่าย",
+      "sourceIds": [
+        "S01",
+        "S14"
+      ],
+      "state": "needs_review",
+      "visibility": "internal"
+    },
+    {
+      "id": "Q08",
+      "workstreamId": "WS03",
+      "title": "ยืนยันฟุตบอลการกุศล 15 ม.ค.",
+      "sourceIds": [
+        "S13"
+      ],
+      "state": "needs_review",
+      "visibility": "internal"
+    },
+    {
+      "id": "Q09",
+      "workstreamId": "WS07",
+      "title": "ยืนยันแผนพิธีและสถานที่ 7 มี.ค.",
+      "sourceIds": [
+        "S01",
+        "S13"
+      ],
+      "state": "needs_review",
+      "visibility": "internal"
+    },
+    {
+      "id": "Q10",
+      "workstreamId": "WS05",
+      "title": "คัดเลือกสื่อฉบับอนุมัติและยืนยัน QR",
+      "sourceIds": [
+        "S12",
+        "S15"
+      ],
+      "state": "needs_review",
+      "visibility": "internal"
+    },
+    {
+      "id": "Q11",
+      "workstreamId": "WS01",
+      "title": "นำเข้าเฉพาะ Google Tasks/Calendar ที่เกี่ยวข้องและกันซ้ำ",
+      "sourceIds": [
+        "S12",
+        "S13"
+      ],
+      "state": "needs_review",
+      "visibility": "internal"
+    },
+    {
+      "id": "Q12",
+      "workstreamId": "WS01",
+      "title": "ขอรายงานความก้าวหน้าจริงจากทุกกลุ่มงาน",
+      "sourceIds": [
+        "S12"
+      ],
+      "state": "needs_review",
+      "visibility": "internal"
+    }
+  ],
+  "brand": {
+    "theme": [
+      "เหลือง",
+      "ทอง",
+      "ครีม",
+      "น้ำตาล",
+      "ล้านนาร่วมสมัย"
+    ],
+    "messageOptions": [
+      "ส่งต่อน้ำใจ",
+      "ให้เพื่อเป็น…ที่พึ่งของทุกชีวิต"
+    ],
+    "assetApprovalStatus": "unverified",
+    "publicRules": [
+      "ไม่เผยแพร่เป้าระดมทุน 8 ล้านบาทจากร่างเดิม",
+      "ไม่เผยแพร่ข้อมูลภายในหรือชื่อสถาบันที่ผู้บริหารขอให้งด",
+      "เน้นวันงาน 7 มีนาคม 2570",
+      "ตรวจข้อความและ QR ก่อนสื่อสาร"
+    ],
+    "sourceIds": [
+      "S12"
+    ]
+  },
+  "companionFiles": [
+    "MW36_Project_Hub_Master_Brief_V1.0.md",
+    "MW36_Calendar_Seed.json",
+    "MW36_Project_Knowledge_Base_V1.0.md",
+    "MW36_Folder_Document_Index.csv"
+  ]
+}

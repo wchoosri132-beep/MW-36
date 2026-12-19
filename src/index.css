@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Anuphan", "IBM Plex Sans Thai", sans-serif;
+  --font-sans: "IBM Plex Sans Thai", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  /* Warm Modern Lanna Golden-Yellow & Cream Palette */
+  --color-canvas: #FFFBF0;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #FDF5E1;
+  --color-border-hairline: #EFE2C4;
+  --color-ink: #3B2313;
+  --color-ink-heading: #4E2A0E;
+  --color-ink-muted: #7C5D3E;
+  --color-lanna-gold: #D49B27;
+  --color-lanna-gold-soft: #FDE9B2;
+  --color-lanna-bronze: #8C5214;
+  --color-lanna-bronze-hover: #6E3E0D;
+  --color-lanna-amber: #B87414;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: var(--color-canvas);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom warm subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #DFCA9F;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C8AA70;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+  }
+}

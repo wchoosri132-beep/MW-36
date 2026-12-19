@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "1.0",
+  "project": {
+    "name": "ครบ 3 รอบ 36 ปี โรงพยาบาลแม่วาง",
+    "slogan": "เคียงอยู่ คู่คนแม่วาง",
+    "eventDate": "2027-03-07",
+    "timezone": "Asia/Bangkok"
+  },
+  "sourceAsOf": "2026-12-19",
+  "sourceNote": "ข้อมูลกำหนดการจริงจาก Google Calendar เท่านั้น ไม่ใช่หลักฐานการดำเนินงานเสร็จสิ้น; all-day end เป็น exclusive; workstream codes เป็นหมวดแนะนำ; integration disabled",
+  "events": [
+    {
+      "id": "seed-cal-001",
+      "title": "ประชุมงานครบ 3 รอบ 36 ปี โรงพยาบาลแม่วาง",
+      "start": "2026-11-05T13:30:00+07:00",
+      "end": "2026-11-05T16:00:00+07:00",
+      "allDay": false,
+      "timezone": "Asia/Bangkok",
+      "sourceType": "google_calendar",
+      "sourceCalendarId": "kf609q2e7u5netbut1s8uuqo2c@group.calendar.google.com",
+      "sourceCalendarName": "ตารางงาน ผอ.วิทิต",
+      "externalId": "u4mjeqosq8gofo2hpn2oaq5350",
+      "sourceUrl": "https://www.google.com/calendar/event?eid=dTRtamVxb3NxOGdvZm8yaHBuMm9hcTUzNTAga2Y2MDlxMmU3dTVuZXRidXQxczh1dXFvMmNAZw&ctz=Asia/Bangkok",
+      "calendarStatus": "confirmed",
+      "verificationStatus": "calendar_schedule_only",
+      "completionStatus": "unverified",
+      "linkedTaskId": null,
+      "progress": null,
+      "suggestedWorkstreamCodes": [
+        "WS01"
+      ],
+      "notes": "ต้นทาง Todoist ผ่าน LifeOS Sync: 6hrXCgC94X6Jp3Vm"
+    },
+    {
+      "id": "seed-cal-002",
+      "title": "ประชุม | ติดตามงาน 36 ปี | รพแม่วาง",
+      "start": "2026-11-18T13:30:00+07:00",
+      "end": "2026-11-18T15:00:00+07:00",
+      "allDay": false,
+      "timezone": "Asia/Bangkok",
+      "sourceType": "google_calendar",
+      "sourceCalendarId": "kf609q2e7u5netbut1s8uuqo2c@group.calendar.google.com",
+      "sourceCalendarName": "ตารางงาน ผอ.วิทิต",
+      "externalId": "nlhbfv8k49th63uq9ok6td73eg",
+      "sourceUrl": "https://www.google.com/calendar/event?eid=bmxoYmZ2OGs0OXRoNjN1cTlvazZ0ZDczZWcga2Y2MDlxMmU3dTVuZXRidXQxczh1dXFvMmNAZw&ctz=Asia/Bangkok",
+      "calendarStatus": "confirmed",
+      "verificationStatus": "calendar_schedule_only",
+      "completionStatus": "unverified",
+      "linkedTaskId": null,
+      "progress": null,
+      "suggestedWorkstreamCodes": [
+        "WS01"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "seed-cal-003",
+      "title": "ลงพื้นที่|นพ.สสจ./รอง นพ.|รพ.แม่วาง",
+      "start": "2026-11-26T09:00:00+07:00",
+      "end": "2026-11-26T12:00:00+07:00",
+      "allDay": false,
+      "timezone": "Asia/Bangkok",
+      "sourceType": "google_calendar",
+      "sourceCalendarId": "kf609q2e7u5netbut1s8uuqo2c@group.calendar.google.com",
+      "sourceCalendarName": "ตารางงาน ผอ.วิทิต",
+      "externalId": "gs60d33r5ngkso9ddcu637msns",
+      "sourceUrl": "https://www.google.com/calendar/event?eid=Z3M2MGQzM3I1bmdrc285ZGRjdTYzN21zbnMga2Y2MDlxMmU3dTVuZXRidXQxczh1dXFvMmNAZw&ctz=Asia/Bangkok",
+      "calendarStatus": "confirmed",
+      "verificationStatus": "calendar_schedule_only",
+      "completionStatus": "unverified",
+      "linkedTaskId": null,
+      "progress": null,
+      "suggestedWorkstreamCodes": [
+        "WS01",
+        "WS02",
+        "WS03"
+      ],
+      "notes": "วาระเรื่อง ผ้าป่า/ตึก"
+    },
+    {
+      "id": "seed-cal-004",
+      "title": "สังคม I ฟุตบอลการกุศล งาน 36 ปี ที่ I รพ.กับดารา",
+      "start": "2027-01-15",
+      "end": "2027-01-16",
+      "allDay": true,
+      "timezone": "Asia/Bangkok",
+      "sourceType": "google_calendar",
+      "sourceCalendarId": "kf609q2e7u5netbut1s8uuqo2c@group.calendar.google.com",
+      "sourceCalendarName": "ตารางงาน ผอ.วิทิต",
+      "externalId": "3o3dahkbf5ivgsibj7kkvkd9ds",
+      "sourceUrl": "https://www.google.com/calendar/event?eid=M28zZGFoa2JmNWl2Z3NpYmo3a2t2a2Q5ZHMga2Y2MDlxMmU3dTVuZXRidXQxczh1dXFvMmNAZw&ctz=Asia/Bangkok",
+      "calendarStatus": "confirmed",
+      "verificationStatus": "calendar_schedule_only",
+      "completionStatus": "unverified",
+      "linkedTaskId": null,
+      "progress": null,
+      "suggestedWorkstreamCodes": [
+        "WS03"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "seed-cal-005",
+      "title": "กิจกรรมระดมทุน | ผ้าป่า รพ.แม่วาง | รพ.แม่วาง",
+      "start": "2027-03-06",
+      "end": "2027-03-08",
+      "allDay": true,
+      "timezone": "Asia/Bangkok",
+      "sourceType": "google_calendar",
+      "sourceCalendarId": "kf609q2e7u5netbut1s8uuqo2c@group.calendar.google.com",
+      "sourceCalendarName": "ตารางงาน ผอ.วิทิต",
+      "externalId": "65i3cp366dh38b9i65h3gb9k60o3gbb2chgm2b9oclh3gd9h6grjidhpc8",
+      "sourceUrl": "https://www.google.com/calendar/event?eid=NjVpM2NwMzY2ZGgzOGI5aTY1aDNnYjlrNjBvM2diYjJjaGdtMmI5b2NsaDNnZDloNmdyamlkaHBjOCBrZjYwOXEyZTd1NW5ldGJ1dDFzOHV1cW8yY0Bn&ctz=Asia/Bangkok",
+      "calendarStatus": "confirmed",
+      "verificationStatus": "calendar_schedule_only",
+      "completionStatus": "unverified",
+      "linkedTaskId": null,
+      "progress": null,
+      "suggestedWorkstreamCodes": [
+        "WS03"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "seed-cal-006",
+      "title": "กิจกรรมสำคัญ | ครบ 3 รอบ 36 ปี รพ.แม่วาง | รพ.แม่วาง",
+      "start": "2027-03-07",
+      "end": "2027-03-08",
+      "allDay": true,
+      "timezone": "Asia/Bangkok",
+      "sourceType": "google_calendar",
+      "sourceCalendarId": "kf609q2e7u5netbut1s8uuqo2c@group.calendar.google.com",
+      "sourceCalendarName": "ตารางงาน ผอ.วิทิต",
+      "externalId": "ke27mmgmdesrgut6c4bcdnqnlk",
+      "sourceUrl": "https://www.google.com/calendar/event?eid=a2UyN21tZ21kZXNyZ3V0NmM0YmNkbnFubGsga2Y2MDlxMmU3dTVuZXRidXQxczh1dXFvMmNAZw&ctz=Asia/Bangkok",
+      "calendarStatus": "confirmed",
+      "verificationStatus": "calendar_schedule_only",
+      "completionStatus": "unverified",
+      "linkedTaskId": null,
+      "progress": null,
+      "suggestedWorkstreamCodes": [
+        "WS07"
+      ],
+      "notes": ""
+    }
+  ]
+}
